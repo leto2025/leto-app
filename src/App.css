@@ -1,38 +1,199 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+/* ===== GLOBAL ===== */
+body {
+  background: #000;
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+/* ===== SURVEY CARD ===== */
+.survey-card {
+  width: 90%;
+  max-width: 700px;
+  margin: 40px auto;
+  background: rgba(20, 20, 20, 0.92);
+  padding: 40px;
+  border-radius: 22px;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  box-shadow: 0 0 25px rgba(212, 175, 55, 0.25);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+/* ===== SURVEY TITLE ===== */
+h2 {
+  text-align: center;
+  color: #D4AF37;
+  font-family: "Playfair Display", serif;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+/* ===== FORM LABELS ===== */
+label {
+  display: block;
+  margin-top: 18px;
+  font-weight: 600;
+  font-size: 15px;
+  color: #e5e5e5;
+}
+
+/* ===== INPUTS + SELECT ===== */
+input,
+select {
+  width: 100%;
+  margin-top: 8px;
+  padding: 12px;
+  background: #111;
+  border: 1px solid #333;
+  border-radius: 10px;
+  font-size: 15px;
+  color: white;
+}
+
+input:focus,
+select:focus {
+  border-color: #D4AF37;
+  outline: none;
+}
+
+/* ===== CHECKBOX ROW ===== */
+.checkbox-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 6px 0;
+}
+
+/* GOLD CHECKBOX STYLE */
+.checkbox-item input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #D4AF37;
+}
+
+/* ===== SUBMIT BUTTON ===== */
+button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 30px;
+  background: #D4AF37;
+  color: black;
+  font-weight: 700;
+  border: none;
+  border-radius: 12px;
+  font-size: 17px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+button:hover {
+  background: #c9a24c;
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.6);
+}
+
+/* ===== LANDING PAGE ===== */
+.landing {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #222 0, #000 55%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 16px;
+  color: white;
+}
+
+.landing-inner {
+  max-width: 800px;
+  width: 100%;
+  border-radius: 28px;
+  padding: 40px 32px 32px;
+  background: rgba(10, 10, 10, 0.92);
+  box-shadow: 0 0 40px rgba(212, 175, 55, 0.35);
+  border: 1px solid rgba(212, 175, 55, 0.45);
+}
+
+.landing-badge {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(212, 175, 55, 0.6);
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #f5f5f5;
+  margin-bottom: 18px;
+}
+
+.landing-title {
+  font-family: "Playfair Display", serif;
+  font-size: 38px;
+  line-height: 1.2;
+  margin: 0 0 18px;
+  color: #fef6da;
+}
+
+.landing-subtitle {
+  font-size: 15px;
+  color: #d0d0d0;
+  max-width: 540px;
+  margin-bottom: 26px;
+}
+
+.landing-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.btn-primary,
+.btn-secondary {
+  border-radius: 999px;
+  padding: 12px 22px;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.btn-primary {
+  background: #d4af37;
+  color: #000;
+  box-shadow: 0 0 16px rgba(212, 175, 55, 0.7);
+}
+
+.btn-primary:hover {
+  background: #c9a24c;
+}
+
+.btn-secondary {
+  background: transparent;
+  color: #f5f5f5;
+  border: 1px solid #444;
+  text-decoration: none;
+}
+
+.btn-secondary:hover {
+  border-color: #d4af37;
+  color: #fef6da;
+}
+
+.landing-strip {
+  margin-top: 10px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: #b8b8b8;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .landing-inner {
+    padding: 28px 20px 22px;
   }
-  to {
-    transform: rotate(360deg);
+
+  .landing-title {
+    font-size: 30px;
   }
 }
